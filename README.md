@@ -96,8 +96,3 @@ This downloads model files and may require substantial disk space and network ba
 ## License
 
 No license is included. Add a license if you want to grant others permission to reuse or modify this project.
-
-## GitHub repository description
-
-> A Python RAG chatbot combining configurable input safety filtering, knowledge-base-grounded responses, and LLM-assisted faithfulness checks.
-
